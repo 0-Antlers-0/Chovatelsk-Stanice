@@ -5,7 +5,15 @@ body {
 }
 
 /*intro*/
-.hero-image {
+
+.Uvodni-intro{
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+
+.Uvodni-image {
     display: block;
     color:rgb(70, 70, 70) ;
     width: 100%;
@@ -21,7 +29,7 @@ body {
 .animals {
     margin-top: 50px;
         width: 70%;
-        margin-left: 200;
+        margin-left: 350px;
 }
 
 
@@ -107,7 +115,7 @@ body {
 .text-list {
     display: grid;
     justify-items: center;
-    margin-top: 30px;
+    margin-top: 50px;
 }
 
 
@@ -141,6 +149,31 @@ body {
     color: white;
     text-align: center;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -215,11 +248,34 @@ body {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*stránka číslo 3*/
-
-
-
-
 
 
 #carouselStackedBottom .carousel-item img {
@@ -320,7 +376,30 @@ body {
     margin-top: 100px;
     margin-left:20px;
 }
-/* stranka čislo 2*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -330,149 +409,272 @@ body {
 
 /*třeti stranka */
 
-
-.breed-heading{
+/*intro*/
+.Nadpis-Plemena{
     display: grid;
     place-items: center;
-    width: min(1200px, calc(100% - 40px));
+    width: 600px;
     height: 240px;
-    margin: 72px auto 0;
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    margin-top: 72px ;
     border-radius: 20px;
     background-color: rgb(148, 38, 38);
-    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
     color: white;
     text-align: center;
+    margin-left: 450px;
 }
 
-.breed-heading h2 {
-    margin: 0;
-    font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 700;
-    letter-spacing: 0.03em;
-}
+/*karty*/
 
-.breed-heading h2::after {
-    display: block;
-    width: 72px;
-    height: 4px;
-    margin: 16px auto 0;
-    border-radius: 999px;
-    background-color: #d47a65;
-    content: "";
-}
-
-.breed-list {
+.Plemena-karty {
     display: grid;
     gap: 22px;
     width: 1100px;
-    max-width: calc(100% - 40px);
-    margin: 52px auto 80px;
+    margin-left: 200px;
+    margin-top: 52px;
 }
 
 
-.breed-item {
+.pavouk {
     display: flex;
     width: 100%;
     height: 360px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
-    background: linear-gradient(110deg, #292323, #3b2929);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
-    overflow: hidden;
+    background-color: #421919;
 }
 
-.breed-item .spider-image {
+.pavouk-image {
     width: 300px;
     min-width: 300px;
     height: 100%;
     object-fit: cover;
+    border-radius: 12px;
 }
 
 
-.breed-details {
-    flex: 1;
+.plemeno-detaily {
     padding: 32px 48px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: flex-start;
     text-align: left;
     color: #e8dfdc;
 }
 
-.breed-details h2 {
-    max-width: 760px;
-    margin: 0;
-    font-size: 1.15rem;
-    font-weight: 400;
-    line-height: 1.7;
-}
 
-.breed-details h2::first-line {
-    color: white;
-    font-size: 1.25rem;
-    font-weight: 700;
-}
 
-.breed-meta {
+
+
+.plemeno-text {
     display: flex;
     justify-content: space-between;
     align-items: center;
     color: black;
 }
-.contact-content {
-    width: min(1200px, calc(100% - 40px));
-    margin: 72px auto 0;
-}
 
-.contact-banner {
+/*lover text o tereariu*/
+
+.OPav {
     display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-columns: 1fr 1fr;
     align-items: stretch;
-    height: 360px;
-    overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 20px;
-    background: linear-gradient(120deg, #292323, #3b2929);
-    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.3);
+    gap: 28px;
+    width: 1100px;
+   margin-bottom: 80px;
+   margin-left: 300px;
 }
 
-.contact-intro {
+.JakMajizit {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 44px;
-}
-
-.eyebrow {
-    margin: 0 0 12px;
-    color: #d47a65;
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-}
-
-.contact-intro h1 {
-    margin: 0 0 16px;
-    color: white;
-    font-size: clamp(2rem, 4vw, 3rem);
-}
-
-.contact-intro > p:last-child {
-    margin: 0;
+    align-items: center;
+    justify-self: center;
+    gap: 16px;
+    padding: 36px;
+    border-radius: 16px;
     color: #e8dfdc;
-    line-height: 1.8;
+    text-align: center;
 }
 
-.contact-banner img {
-    width: 100%;
-    height: 360px;
+/*fotka teraria*/
+
+
+.terarium{
+margin-top: 50px;
+border-radius: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* konec stránky 3*/
+
+/*stránka č4*/
+
+
+/*kolotoc*/
+
+.Potomci-text {
+    max-width: 420px;
+    color: #e8dfdc;
+}
+
+
+
+.Kontent-kolotoc{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 48px;
+    margin-bottom: 76px;
+    margin-top: 80px;
+    margin-left: 230px;
+    align-items: center;
+}
+
+#carouselStackedBottom  {
+    height: 400px;
     object-fit: cover;
 }
 
-.contact-details {
+
+
+/*Karty*/
+.Kontent {
+    width: 1200px;
+    margin-left: 80px;
+    margin-right: 80px;
+}
+
+.Potomci-Leva {
+  
+    display: flex;
+    flex-direction: row;     
+    align-items: flex-end; 
+    gap: 24px;      
+    text-align: center;   
+    align-items: center;      
+}
+
+.P-fotka{
+    border-radius: 20px;
+    width: 440;
+    min-height: 300;
+    object-fit: cover;
+    
+}
+
+
+.Potomci-Prava{
+    margin-left: 400px;
+       display: flex;
+    flex-direction: row-reverse;     
+    align-items: flex-start; 
+    gap: 24px;  
+    width: 800px;
+    text-align: center;
+    align-items: center;  
+    
+}
+
+/*konec stránky 4 */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*stránka 5*/
+
+
+
+/* Navštivte nás kontainer*/
+.Kontakty {
+    width: 1000px;
+    margin-bottom: 70px;
+    margin-left: 270px;
+    margin-top: 80px;
+    
+}
+
+
+.Fotka-Strediska{
+    width: fit-content;
+    margin-left: 170px;
+    border-radius: 5px;
+}
+
+
+.Kontakty-B {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    height: 360px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #421919;
+}
+
+.Kontakty-objem {
+    display: flex;
+    flex-direction: column;
+    padding: 44px;
+}
+
+
+
+.Nadpis-mini {
+    color: #d47a65;
+    font-weight: 700;
+    margin-left: 12px;
+}
+
+
+/*dolní kontainer*/
+
+.OteviraciDoba {
     display: grid;
     grid-template-columns: minmax(260px, 0.75fr) minmax(0, 1.25fr);
     align-items: center;
@@ -480,149 +682,39 @@ body {
     margin-top: 32px;
 }
 
-.hours-panel {
+.OteviraciHodiny {
     padding: 32px;
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
     background: linear-gradient(135deg, #252020, #372828);
 }
 
-.hours-panel h2,
-.map-panel h2 {
-    margin: 0 0 20px;
-    color: white;
-    font-size: 1.6rem;
-}
 
-.hours-row {
+
+
+.hours {
     display: flex;
     justify-content: space-between;
     gap: 16px;
     padding: 16px 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
     color: #e8dfdc;
 }
 
-.hours-row time {
-    color: white;
-    font-weight: 700;
-    white-space: nowrap;
-}
+
 
 .hours-note {
     margin: 16px 0 0;
     color: #c9c1be;
 }
 
-.map-panel img {
+.Mapa-Okoli {
     display: block;
     width: 100%;
     height: 300px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
     object-fit: cover;
 }
 
-.spider-image{
-    width: 200px;
-    height: 200px;
-    border-radius: 12px;
-}
 
-.breed-divider{
-    background-color: rgb(155, 67, 67);
-    width: 1100px;
-    max-width: calc(100% - 40px);
-    height: 2px;
-    margin: 52px auto 80px;
-    border-radius: 999px;
-}
+/*konec stránky 5*/
 
-.habitat-section {
-    display: grid;
-    grid-template-columns: 1fr 1.1fr;
-    align-items: stretch;
-    gap: 28px;
-    width: 1100px;
-    max-width: calc(100% - 40px);
-    margin: 0 auto 80px;
-}
-
-.habitat-copy {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    justify-self: center;
-    gap: 16px;
-    width: min(800px, 100%);
-    min-height: 300px;
-    padding: 36px;
-    border-radius: 16px;
-    color: #e8dfdc;
-    line-height: 1.8;
-    text-align: center;
-}
-
-.habitat-copy h2 {
-    margin: 0;
-    color: white;
-    font-size: 2rem;
-    letter-spacing: 0.08em;
-}
-
-.habitat-copy p {
-    margin: 0;
-}
-
-.habitat-section img {
-    width: 100%;
-    height: 380px;
-
-    border-radius: 16px;
-    object-fit: cover;
-}
-
-.habitat-heading {
-    margin: 0 0 24px;
-    color: white;
-    font-size: 2rem;
-    text-align: center;
-}
-
-.habitat-facts {
-    flex-wrap: wrap;
-    align-items: stretch;
-    width: calc(100% - 40px);
-}
-
-.habitat-facts .box {
-    display: flex;
-    flex: 1 1 250px;
-    flex-direction: column;
-    justify-content: center;
-    gap: 12px;
-    box-sizing: border-box;
-    height: auto;
-    min-height: 200px;
-    padding: 24px;
-    color: #f5f1eb;
-    text-align: center;
-}
-
-.habitat-facts .box-large {
-    min-height: 220px;
-}
-
-.habitat-facts h3 {
-    margin: 0;
-    color: white;
-    font-size: 1.2rem;
-}
-
-.habitat-facts p {
-    margin: 0;
-    color: #f2e7e7;
-    line-height: 1.6;
-}
