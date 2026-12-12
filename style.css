@@ -62,21 +62,6 @@ body {
 }
 
 /* proč nám věřit*/
-.boxes {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 16px;
-    margin-top: 30px;
-    margin-left: 30px;
-}
-
-.box {
-    display: flex;
-    height: 200px;
-    border-radius: 12px;
-    background-color: rgb(128, 54, 54);
-}
 
 
 .Nadpis-NejcastejsiDotazy {
@@ -467,6 +452,54 @@ border-radius: 12px;
     align-items: center;  
     
 }
+
+
+
+
+.proces{
+display: grid;
+grid-template-columns: 1fr 2fr 1fr;
+width: 1200px;
+height: 300px;
+justify-content: center;
+align-items: center;
+gap: 12px;
+margin-left: 160px;
+margin-top: 50px;
+
+}
+
+
+
+
+.proces-prodeje{
+display: flex;
+flex-direction: column;
+background-color: #7e3232;
+width: 400px;
+height: 200px;
+border-radius: 12px;
+text-align: center;
+justify-content: center;
+
+
+}
+
+
+.proces-prodeje2{
+display: flex;
+flex-direction: column;
+background-color: #7e3232;
+width: 450px;
+height: 250px;
+border-radius: 12px;
+text-align: center;
+justify-content: center;
+
+}
+
+
+
 
 /*konec stránky 4 */
 
